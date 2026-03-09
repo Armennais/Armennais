@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @Armennais
-- 👀 I’m interested in Data Science/Machine Learning
-- 🌱 I’m currently learning Pyton and Math
-- 💞️ I’m looking to collaborate on new startup
-- 📫 How to reach me armensargsyan1920@gmail.com
+👨‍💻 Flutter & Full-Stack Developer | 4+ Years Experience
+Passionate about building scalable, maintainable, and high-performance apps 🌟. Experienced in Flutter, Firebase, Laravel, and clean architecture 💡.
 
-<!---
-Armennais/Armennais is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+✨ What I Do:
+
+Mobile & Web Apps Development 📱💻
+
+State Management & Architecture (BLoC, Provider, Riverpod) 🏗️
+
+CI/CD & Deployment Automation 🚀
+
+REST APIs & Backend Development (Laravel, Node.js) 🔧
+
+UI/UX Improvements & Animations 🎨
+
+🌍 Always exploring new technologies, optimizing workflows, and contributing to open-source projects 🔥.
+
+📬 Let's connect and build something amazing together!
