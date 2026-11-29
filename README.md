@@ -1,4 +1,4 @@
-👨‍💻 Flutter & Full-Stack Developer | 4+ Years Experience
+👨‍💻 Flutter & Full-Stack Developer | 6+ Years Experience
 Passionate about building scalable, maintainable, and high-performance apps 🌟. Experienced in Flutter, Firebase, Laravel, and clean architecture 💡.
 
 ✨ What I Do:
